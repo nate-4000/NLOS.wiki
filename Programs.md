@@ -12,7 +12,7 @@ There are a few QoL commands for making editing easier without accidents:
 ### Syntax:
 `run <filename>`
 ### Usage:
-Runs a given program, as long as it is a valid program that NLOS can work with.  
+Runs a given program, as long as it is a valid program that NLOS can work with, and that program exists in the current directory.  
 Supported files:
 * `.py`
 * `.pyc`
