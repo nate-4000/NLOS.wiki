@@ -8,3 +8,11 @@ There are a few QoL commands for making editing easier without accidents:
 * `:u`: rereads the file and reprints it.  
 * `:r`: replaces a line in the file.  
 * `:e`: exits the program and saves the file.
+## `run`
+### Syntax:
+`run <filename>`
+### Usage:
+Runs a given program, as long as it is a valid program that NLOS can work with.  
+Supported files:
+* `.py`
+* `.pyc`
