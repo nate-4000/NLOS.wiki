@@ -2,7 +2,7 @@ If you haven't read the manpage for `programs` yet, you probably went here to ta
 
 ## Making the basic structure
 The main function of a program in NLOS is `nlosrun()`, with no arguments. The variables inside the function are sandboxed, meaning the only way your program can talk to other programs, is through a file. Editing programs is easy, you just use `edit`, and specify a filename. Make note that all programs have `.py` file extensions. If you do not like this, go complain to the Python devs.
-If you do not know how to use the `edit` command, please go see [`edit`](https://www.example.com)
+If you do not know how to use the `edit` command, please go see [`edit`](https://github.com/nate-4000/NLOS/wiki/Programs#edit)
 
 Programs should have this structure:
 ```py
