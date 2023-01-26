@@ -1,3 +1,7 @@
+# Introduction
+Programs, or commands, are builtin operations that the system can execute.
+When a command is executed, it is run through an if/else hel, until the command is valid.
+
 # Programs
 ## `edit`
 ### Syntax:
