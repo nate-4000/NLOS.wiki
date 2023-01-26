@@ -7,7 +7,11 @@ If you do not know how to use the `edit` command, please go see [`edit`](Program
 Programs should have this structure:
 ```py
 def nlosrun():
-    # program goes here
+	try:
+	    # program goes here
+	    return 0
+    except:
+	    return 1
 
 if __name__ == "__main__":
     print("This file is not meant to be run by Python.\nPlease install or open in NLOS to run this application.")
@@ -17,9 +21,12 @@ But if you want to be lazy, this works too:
 def nlosrun():
     # program goes here
 ```
+But if this is used, a warning will be raised saying that the program did not return a response code.
 Please do not attempt to mess with the system files. The OS will cry.
 
-Programs will soon be capable of returning an integer response code.
+## Response codes
+Programs can return an integer response code, between 0 and 255.
+The integer is formatted as hexadecimal to the user for no reason.
 The proposed table of response codes at the time of writing is:
 
 |response|number|
@@ -28,4 +35,4 @@ The proposed table of response codes at the time of writing is:
 |`fail`|`1`|
 |`panic`|`255`|
 
-Panic should only be called if and only if there is an `ValueError`, specifically `I/O operation on closed file.` Once this error is raised, the program should exit immediately, returning 255, and unloading itself.
+Panic should only be called if something goes horribly wrong.
