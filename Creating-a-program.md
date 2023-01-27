@@ -29,10 +29,12 @@ Programs can return an integer response code, between 0 and 255.
 The integer is formatted as hexadecimal to the user for no reason.
 The proposed table of response codes at the time of writing is:
 
-|response|number|
-|---|---|
-|`ok`|`0`|
-|`fail`|`1`|
-|`panic`|`255`|
+|response|number|hex|implemented|
+|---|---|---|---|
+|`ok`|`0`|`0`|yes|
+|`fail`|`1`|`1`|yes|
+|`interrupted`|`254`|`FE`|no|
+|`panic`|`255`|`FF`|yes|
 
-Panic should only be called if something goes horribly wrong.
+Interrupted should be returned when `KeyboardInterrupt` is raised.
+Panic should only be returned if something goes horribly wrong.
