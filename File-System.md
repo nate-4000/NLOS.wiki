@@ -7,9 +7,9 @@ The top of NLOS's semi-sandbox. Using `cd ..` will break immersion here, but a s
 ### `/sys/main.py`
 The main NLOS kernal. Must be run from its parent dir for some weird reason.
 ### `/sys/login.py`
-The login handler. Just handles logins, plus some other magic.
+The login handler. Just handles logins, plus some hacky stuff for executing functions from the rootdirectory, using `rdexec()`. Expect a wiki page specifically for this file later. ^29db50
 ### `/sys/filesys.py`
-The filesystem babysitter. Gives info from the toplevel down to NLOS. Also contains some hacky stuff for executing functions from the rootdirectory, using `rdexec()`. Expect a wiki page specifically for this file later.
+The filesystem babysitter. Gives info from the toplevel down to NLOS.
 ### `/sys/editor.py`
 The [`edit`](Programs#edit) command real file location. Just a single file, and not very good looking.
 ### `/sys/gas.py`
