@@ -20,3 +20,8 @@ Runs a given program, as long as it is a valid program that NLOS can work with, 
 Supported files:
 * `.py`
 * `.pyc`
+## `man`
+### Syntax:
+`man <commandname>`
+### Usage:
+Prints the manpage for the given command, out of [`/sys/man.json`](File%20System#/sys/man.json). The `man.json` file contains all manpages, in a mostly human readable format.
