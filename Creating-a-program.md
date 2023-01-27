@@ -22,11 +22,10 @@ def nlosrun():
     # program goes here
 ```
 But if this is used, a warning will be raised saying that the program did not return a response code.
-Please do not attempt to mess with the system files. The OS will cry.
 
 ## Response codes
-Programs can return an integer response code, between 0 and 255.
-The integer is formatted as hexadecimal to the user for no reason.
+Programs can return an integer response code, between 0 and 255.  
+The integer is formatted as hexadecimal to the user for no reason.  
 The proposed table of response codes at the time of writing is:
 
 |response|number|hex|implemented|
@@ -36,5 +35,5 @@ The proposed table of response codes at the time of writing is:
 |`interrupted`|`254`|`FE`|no|
 |`panic`|`255`|`FF`|yes|
 
-Interrupted should be returned when `KeyboardInterrupt` is raised.
+Interrupted should be returned when `KeyboardInterrupt` is raised.  
 Panic should only be returned if something goes horribly wrong.
