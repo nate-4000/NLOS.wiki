@@ -5,6 +5,7 @@ Instructions are as follows:
 |---|---|---|
 |`jmp`|`n`|jump to line number `n`|
 |`jif`|`var1` (`<`\|`=`\|`>`) `var2` `n`|jump to line number `n` if `var1` (`<`\|`=`\|`>`) `var2`|
+|`vjm`|`var`|jump to the line number with value of `var`|
 |`var`|`varname`|create a variable `varname`. variables are initialized with no value, so remember to `set` them.|
 |`set`|`varname` `n`|set variable `varname` to `n`|
 |`iov`|`varname`|output the value of `varname`|
