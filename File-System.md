@@ -19,7 +19,7 @@ The system shell. Opened with `open()`, needs a user as argument. See [[Programs
 ### `/sys/runprg.py`
 The [`run`](Programs#run) commands real file location. Magic and python heresy happen here.
 ### `/sys/runbas.py`
-The file to run (NBasic) programs
+The file to run [[NBasic]] programs
 ### `/sys/man.py`
 The [`man`](Programs#man) commands real file location. Uses some dictionary manipulation, a list of valid keys, and some `json`'ing to deliver you your manpage.
 ### `/sys/man.json`
