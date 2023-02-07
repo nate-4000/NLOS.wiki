@@ -18,7 +18,7 @@ The next thing we see is a cd to the true root directory; a cd to where the root
 
 After that, there is a very confusing bit of code to the newer python users: `func(*args)`. All this does is unpack whatever was in `args` into `func` to be treated as arguments.
 
-Last of all, the temporary directory variable is used as we go boack to where we started, leaving only the trace of whatever `func` did.
+Last of all, the temporary directory variable is used as we go back to where we started, leaving only the trace of whatever `func` did.
 
 
 
