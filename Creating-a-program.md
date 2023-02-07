@@ -7,7 +7,7 @@ If you do not know how to use the `edit` command, please go see [`edit`](Program
 Programs should have this structure:
 ```py
 def nlosrun():
-	try:
+    try:
 	    # program goes here
 	    return 0
     except:
