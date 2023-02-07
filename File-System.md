@@ -1,4 +1,4 @@
-This page contains the explaination for each file and directory in the NLOS system, in hierarchical order.
+This page contains the explanation for each file and directory in the NLOS system, in hierarchical order.
 
 # `/`
 The top of NLOS's semi-sandbox. Using `cd ..` will break immersion here, but a small price to pay for a filesystem.
@@ -11,13 +11,15 @@ The login handler. Just handles logins, plus some hacky stuff for executing func
 ### `/sys/filesys.py`
 The filesystem babysitter. Gives info from the toplevel down to NLOS.
 ### `/sys/editor.py`
-The [`edit`](Programs#edit) command real file location. Just a single file, and not very good looking.
+The [`edit`](Programs#edit) command real file location. Just a single file, and not very good-looking.
 ### `/sys/gas.py`
 The GaS file. Stands for Get and Store. Was once directly embedded into the login handler, then moved out as the `.json` files started to become more important.
 ### `/sys/shell.py`
 The system shell. Opened with `open()`, needs a user as argument. See [[Programs]] for more info.
 ### `/sys/runprg.py`
 The [`run`](Programs#run) commands real file location. Magic and python heresy happen here.
+### `/sys/runbas.py`
+The file to run [NBasic] program
 ### `/sys/man.py`
 The [`man`](Programs#man) commands real file location. Uses some dictionary manipulation, a list of valid keys, and some `json`'ing to deliver you your manpage.
 ### `/sys/man.json`
@@ -25,9 +27,9 @@ The JSON file storing all your loyal manpages. Mess with this and `man` will cry
 ### `/sys/names.json`
 The JSON file storing all the translations for your system. Mess with this and your system won't even start.
 ### `/sys/rtc.json`
-The JSON file storing response codes. Mess with this and either programs wont run or all response codes become invalid.
+The JSON file storing response codes. Mess with this and either programs won't run or all response codes become invalid.
 ### `/sys/shadow.json`
-The JSON file storing encypted passwords. Mess with this and either noone can sign in, or the system crashes on boot.
+The JSON file storing encrypted passwords. Mess with this and either no one can sign in, or the system crashes on boot.
 ## `/bin/`
 The bin of the system. Things go here.
 ### `/bin/progs/`
