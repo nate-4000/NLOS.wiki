@@ -9,6 +9,7 @@ Instructions are as follows:
 |`vjm`|`var`|jump to the line number with value of `var`|
 |`var`|`varname`|create a variable `varname`. variables are initialized with no value, so remember to `set` them.|
 |`set`|`varname` `n`|set variable `varname` to `n`|
+|`inn`|`varname`|ask the user for a number. only integers.|
 |`iov`|`varname`|output the value of `varname`|
 |`ios`|`...`|output anything after this.|
 |`cpy`|`var1` `var2`|copy the value of `var1` to `var2`|
