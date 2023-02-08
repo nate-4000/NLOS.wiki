@@ -1,4 +1,5 @@
-NBasic is an `asm` like language, inspired by both Basic and Assembly.
+NBasic is an `asm` like language, inspired by both Basic and Assembly.  
+All variables are integers.
 Instructions are as follows:
 
 |instruction|parameters|description|
