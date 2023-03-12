@@ -1,5 +1,7 @@
 NBasic is an `asm` like language, inspired by both Basic and Assembly.  
 All variables are integers.  
+***There are no strings.***  
+Comments are denoted by `#` or `%`  
 Instructions are as follows:
 
 |instruction|parameters|description|
